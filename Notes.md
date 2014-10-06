@@ -18,7 +18,8 @@ Market Orders have been rolled into master. The UI could still use some (a lot) 
 > Currently, MarketOrders are not shown by default in the interface (I don't think), so hopefully it isn't a major issue. If it is, I can disable MarketOrders completely. At least until we figure out what to do about the database changes needed to support the feature.
 
 ***
-Finished (enough) as of v0.3
+Finished (enough) as of v0.3.
+
 The SkillView3 branch has made quite a bit of progress ripping out the old code and cleaning it up (a bit). That should make it easier to add a couple of new skill plan related features:
 
 * Sorting a skill plan (without breaking dependencies)
