@@ -3,8 +3,9 @@ Random notes.
 ***
 Next steps, with a very tentative order:
 
-1. Mail
-2. Industry Jobs
+1. Search/Filter on all new views (Market Orders, Contracts, Mail, Industry Jobs)
+2. Wallet Journal and Transactions
+3. Add attribute remaps as part of a skill plan
 3. PI (with pretty maps and all)
 4. Support for cloud storage/syncing of all non-SDE data
 
